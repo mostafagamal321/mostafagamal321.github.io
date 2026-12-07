@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login done - Moshkela Reels</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Almost done</h1>
+<p>Copy this whole address and paste it into the terminal where <code>python publish.py --setup-tiktok</code> is waiting.</p>
+<p class="ar">انسخ العنوان ده كله والصقه في الترمينال اللي مستني.</p>
+<div class="box" id="u"></div><p><button id="b">Copy</button> <span id="ok"></span></p>
+<script>
+const u = location.href; document.getElementById('u').textContent = u;
+document.getElementById('b').onclick = async () => {
+  try { await navigator.clipboard.writeText(u); document.getElementById('ok').textContent = 'Copied ✓'; }
+  catch (e) { document.getElementById('ok').textContent = 'Select the text above and copy it.'; }
+};
+</script></body></html>
